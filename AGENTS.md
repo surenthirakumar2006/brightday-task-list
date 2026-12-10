@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep the task tracker within the existing TanStack Start app and store its personal task list in browser LocalStorage; this preserves the project bootstrap while avoiding an unnecessary backend.

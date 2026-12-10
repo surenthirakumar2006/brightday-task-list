@@ -73,75 +73,83 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --radius: 0.5rem;
+  --background: oklch(0.974 0.009 291);
+  --foreground: oklch(0.235 0.035 290);
+  --card: oklch(0.998 0.002 291);
+  --card-foreground: oklch(0.235 0.035 290);
+  --popover: oklch(0.998 0.002 291);
+  --popover-foreground: oklch(0.235 0.035 290);
+  --primary: oklch(0.52 0.2 294);
+  --primary-foreground: oklch(0.99 0.003 291);
+  --secondary: oklch(0.945 0.025 294);
+  --secondary-foreground: oklch(0.37 0.11 294);
+  --muted: oklch(0.954 0.012 291);
+  --muted-foreground: oklch(0.52 0.035 290);
+  --accent: oklch(0.945 0.025 294);
+  --accent-foreground: oklch(0.37 0.11 294);
+  --destructive: oklch(0.55 0.21 25);
+  --destructive-foreground: oklch(0.99 0.003 291);
+  --border: oklch(0.89 0.015 291);
+  --input: oklch(0.89 0.015 291);
+  --ring: oklch(0.66 0.15 294);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
+  --sidebar: oklch(0.974 0.009 291);
+  --sidebar-foreground: oklch(0.235 0.035 290);
+  --sidebar-primary: oklch(0.52 0.2 294);
+  --sidebar-primary-foreground: oklch(0.99 0.003 291);
+  --sidebar-accent: oklch(0.945 0.025 294);
+  --sidebar-accent-foreground: oklch(0.37 0.11 294);
+  --sidebar-border: oklch(0.89 0.015 291);
+  --sidebar-ring: oklch(0.66 0.15 294);
+  --priority-high: oklch(0.55 0.2 27);
+  --priority-medium: oklch(0.63 0.15 64);
+  --priority-low: oklch(0.53 0.13 158);
+  --task-shadow: 0 18px 50px -30px oklch(0.37 0.1 294 / 28%);
 }
 
 .dark {
   color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
+  --background: oklch(0.19 0.022 291);
+  --foreground: oklch(0.955 0.009 291);
+  --card: oklch(0.235 0.025 291);
+  --card-foreground: oklch(0.955 0.009 291);
+  --popover: oklch(0.235 0.025 291);
+  --popover-foreground: oklch(0.955 0.009 291);
+  --primary: oklch(0.72 0.14 294);
+  --primary-foreground: oklch(0.2 0.035 291);
+  --secondary: oklch(0.3 0.035 291);
+  --secondary-foreground: oklch(0.92 0.012 291);
+  --muted: oklch(0.3 0.035 291);
+  --muted-foreground: oklch(0.74 0.02 291);
+  --accent: oklch(0.34 0.055 294);
+  --accent-foreground: oklch(0.95 0.01 291);
+  --destructive: oklch(0.69 0.18 25);
+  --destructive-foreground: oklch(0.18 0.025 291);
+  --border: oklch(0.39 0.025 291);
+  --input: oklch(0.39 0.025 291);
+  --ring: oklch(0.68 0.12 294);
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
   --chart-4: oklch(0.627 0.265 303.9);
   --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --sidebar: oklch(0.235 0.025 291);
+  --sidebar-foreground: oklch(0.955 0.009 291);
+  --sidebar-primary: oklch(0.72 0.14 294);
+  --sidebar-primary-foreground: oklch(0.2 0.035 291);
+  --sidebar-accent: oklch(0.3 0.035 291);
+  --sidebar-accent-foreground: oklch(0.92 0.012 291);
+  --sidebar-border: oklch(0.39 0.025 291);
+  --sidebar-ring: oklch(0.68 0.12 294);
+  --priority-high: oklch(0.77 0.14 27);
+  --priority-medium: oklch(0.81 0.12 64);
+  --priority-low: oklch(0.76 0.12 158);
+  --task-shadow: 0 20px 52px -28px oklch(0.06 0.02 291 / 58%);
 }
 
 @layer base {
@@ -152,5 +160,100 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: "Avenir Next", Avenir, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
   }
+}
+
+.task-app {
+  min-height: 100vh;
+  padding: 42px 24px 30px;
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.task-wrap { width: min(100%, 760px); margin: 0 auto; }
+.task-topbar { display: flex; align-items: center; justify-content: space-between; }
+.task-brand { display: flex; align-items: center; gap: 11px; }
+.task-brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border-radius: 10px; background: var(--accent); color: var(--primary); }
+.task-brand-mark svg { width: 20px; height: 20px; }
+.task-brand-name { color: var(--foreground); font-size: 17px; font-weight: 720; }
+.task-theme-toggle { color: var(--muted-foreground); }
+.task-theme-toggle:hover { color: var(--primary); }
+.task-intro { padding: 42px 0 27px; }
+.task-eyebrow { margin: 0 0 11px; color: var(--primary); font-size: 10px; font-weight: 750; letter-spacing: 1.4px; }
+.task-intro h1 { margin: 0; color: var(--foreground); font-size: clamp(29px, 5vw, 39px); font-weight: 680; line-height: 1.15; }
+.task-subtitle { margin: 10px 0 0; color: var(--muted-foreground); font-size: 15px; }
+.task-panel { overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: var(--card); box-shadow: var(--task-shadow); }
+.task-panel-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 25px 27px 19px; }
+.task-panel-heading h2 { margin: 0; color: var(--card-foreground); font-size: 19px; font-weight: 680; }
+.task-count-copy { margin: 6px 0 0; color: var(--muted-foreground); font-size: 13px; }
+.task-progress { display: grid; justify-items: end; min-width: 70px; }
+.task-progress-value { color: var(--primary); font-size: 19px; font-weight: 700; }
+.task-progress-label { color: var(--muted-foreground); font-size: 11px; }
+.task-progress-track { height: 3px; margin: 0 27px; overflow: hidden; border-radius: 99px; background: var(--muted); }
+.task-progress-fill { display: block; height: 100%; border-radius: inherit; background: var(--primary); transition: width 240ms ease; }
+.task-form { display: grid; grid-template-columns: minmax(0, 1fr) 148px auto; gap: 9px; padding: 22px 27px 23px; }
+.task-input { height: 43px; border-color: var(--border); border-radius: 6px; background: var(--background); color: var(--foreground); font-size: 14px; box-shadow: none; }
+.task-input::placeholder { color: var(--muted-foreground); opacity: .8; }
+.task-priority-select { width: 100%; height: 43px; padding: 0 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--background); color: var(--foreground); font: inherit; font-size: 13px; }
+.task-priority-select:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.task-add-button { height: 43px; padding: 0 17px; border-radius: 6px; box-shadow: none; }
+.task-add-button svg { width: 17px; height: 17px; }
+.task-list-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 27px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.task-filters { display: flex; align-items: center; gap: 3px; }
+.task-filter-button { height: 31px; padding: 0 11px; color: var(--muted-foreground); font-size: 12px; }
+.task-filter-button.is-selected { background: var(--accent); color: var(--accent-foreground); font-weight: 650; }
+.task-filter-button.is-selected:hover { background: var(--accent); color: var(--accent-foreground); }
+.task-total-label { display: inline-flex; align-items: center; gap: 6px; color: var(--muted-foreground); font-size: 12px; white-space: nowrap; }
+.task-total-label svg { width: 14px; height: 14px; color: var(--primary); }
+.task-list { min-height: 205px; margin: 0; padding: 0 27px; list-style: none; }
+.task-row { display: flex; min-height: 64px; align-items: center; gap: 13px; border-bottom: 1px solid var(--border); animation: task-enter 180ms ease both; }
+.task-checkbox { width: 19px; height: 19px; border-color: var(--muted-foreground); border-radius: 5px; }
+.task-row-title { min-width: 0; flex: 1; overflow-wrap: anywhere; color: var(--card-foreground); font-size: 14px; line-height: 1.4; transition: color 160ms ease; }
+.task-row.is-completed .task-row-title { color: var(--muted-foreground); text-decoration: line-through; text-decoration-thickness: 1px; }
+.task-priority-badge { display: inline-flex; align-items: center; gap: 6px; min-width: 70px; justify-content: center; padding: 5px 8px; border-radius: 5px; font-size: 11px; font-weight: 600; }
+.task-priority-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.priority-high { color: var(--priority-high); background: color-mix(in oklch, var(--priority-high) 11%, var(--card)); }
+.priority-medium { color: var(--priority-medium); background: color-mix(in oklch, var(--priority-medium) 12%, var(--card)); }
+.priority-low { color: var(--priority-low); background: color-mix(in oklch, var(--priority-low) 11%, var(--card)); }
+.task-delete-button { width: 34px; height: 34px; color: var(--muted-foreground); opacity: .65; }
+.task-delete-button:hover { color: var(--destructive); background: color-mix(in oklch, var(--destructive) 10%, var(--card)); opacity: 1; }
+.task-delete-button svg { width: 16px; height: 16px; }
+.task-empty-state { display: flex; min-height: 205px; flex-direction: column; align-items: center; justify-content: center; gap: 7px; color: var(--muted-foreground); text-align: center; }
+.task-empty-state strong { color: var(--card-foreground); font-size: 14px; font-weight: 650; }
+.task-empty-state > span:last-child { font-size: 12px; }
+.task-empty-icon { display: grid; width: 38px; height: 38px; margin-bottom: 3px; place-items: center; border-radius: 50%; background: var(--accent); color: var(--primary); }
+.task-empty-icon svg { width: 18px; height: 18px; }
+.task-panel-footer { display: flex; align-items: center; justify-content: space-between; padding: 15px 27px; border-top: 1px solid var(--border); color: var(--muted-foreground); font-size: 11px; }
+.task-page-footer { padding-top: 22px; color: var(--muted-foreground); font-size: 11px; text-align: center; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+@keyframes task-enter { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+@media (max-width: 600px) {
+  .task-app { padding: 24px 15px 22px; }
+  .task-intro { padding: 33px 0 22px; }
+  .task-panel-heading { padding: 21px 18px 16px; }
+  .task-progress-track { margin: 0 18px; }
+  .task-form { grid-template-columns: minmax(0, 1fr) auto; padding: 18px; }
+  .task-input { grid-column: 1 / -1; }
+  .task-priority-select { min-width: 0; }
+  .task-add-button { justify-self: end; }
+  .task-list-toolbar { padding: 10px 15px; }
+  .task-list { padding: 0 17px; }
+  .task-row { gap: 10px; }
+  .task-priority-badge { min-width: 62px; padding-right: 6px; padding-left: 6px; }
+  .task-panel-footer { padding: 14px 18px; }
+}
+
+@media (max-width: 380px) {
+  .task-total-label { font-size: 0; gap: 0; }
+  .task-total-label svg { width: 17px; height: 17px; }
+  .task-filter-button { padding: 0 8px; }
+  .task-row { gap: 8px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
